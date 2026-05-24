@@ -1,0 +1,96 @@
+/*font using*/
+* {
+	font-family: "JetBrainsMono Nerd Font", sans-serif;
+	font-size: 13px;
+}
+/*bar*/
+window#waybar {
+	background: rgba(13, 13, 13, 0.1);
+	color: #00ff00;
+	border: none;
+}
+
+#workspaces button {
+	padding: 2px 8px;
+	color: #00ff00;
+	font-size: 5px;
+	background: transparent;
+	border: none;
+}
+
+#workspaces button.active {
+	background: #00ff00;
+	color: #0d0d0d;
+	border-radius: 50px;
+}
+/*distance 1 modules*/
+#window {
+	margin-left: 14px;
+}
+#clock {
+	color: #ffffff;
+	margin-left: 25px;
+}
+/*color red icon*/
+#custom-notif.critical, #custom-close, #bluetooth, #pulseaudio.muted {
+	color: #f38ba8;
+}
+/*border left close*/
+#tray { padding-left: 6px; }
+#custom-wofi { padding-right: 10px; padding-left: 15px; }
+#custom-temperature { padding-left: 14px; padding-right: 4px; }
+#custom-temperature, #tray, #custom-wofi {
+        border: 2px solid #00ff00;
+        border-right: none;
+        border-radius: 50px 0 0 50px;
+	margin: 0;
+}
+/* border center */
+#custom-wifi, #custom-notif, #custom-minimize, #custom-fullscreen, #custom-term, #custom-memory, #custom-cpu, #custom-disk, #custom-copypaste, #custom-calendar, #bluetooth, #pulseaudio {
+	border: 2px solid #00ff00;
+	border-left: none;
+	border-right: none;
+	padding: 0 6px;
+	margin: 0;
+}
+/*border right close*/
+#custom-powermenu, #custom-close, #battery {
+        border: 2px solid #00ff00;
+        border-radius: 0 50px 50px 0;
+        border-left: none;
+        padding-right: 15px;
+	padding-left: 5px;
+	margin: 0;
+}
+/*icon color warning*/
+#custom-temperature.warning, #custom-memory.warning, #custom-cpu.warning, #custom-disk.warning, #bluetooth.disabled, #battery.warning {
+	color: #e0af68;
+}
+/*icon color critical*/
+#custom-temperature.critical, #custom-memory.critical, #custom-cpu.critical, #custom-disk.critical, #battery.critical {
+	color: #f7768e;
+	animation-name: blink;
+	animation-duration: 0.5s;
+	animation-iteration-count: infinite;
+	animation-direction: alternate;
+}
+#custom-copypaste.warning, #custom-notif.warning, #bluetooth.connected, #battery.plugged {
+	color: #7dcfff;
+}
+#battery.charging {
+	color: #a6e3a1;
+}
+@keyframes blink {
+	to {
+		background-color: #f7768e;
+		color: #1a1b26;
+	}
+}
+/*all icon zoom size*/
+* :hover {
+	font-size: 18px;
+}
+/*distance all tray*/
+#tray * {
+	margin: 3px;
+}

@@ -1,0 +1,154 @@
+{
+	"layer": "top",
+	"position": "top",
+        "height": 10,
+	"modules-left": ["custom/wofi", "custom/term", "custom/minimize", "custom/fullscreen", "custom/close", "clock", "hyprland/window"],
+	"modules-center": ["hyprland/workspaces"],
+	"modules-right": ["custom/temperature", "custom/wifi", "custom/disk", "custom/memory", "custom/cpu", "battery", "tray", "custom/copypaste", "custom/calendar", "bluetooth", "pulseaudio", "custom/notif", "custom/powermenu"],
+
+	"custom/wifi": {
+		"format": "⇅",
+		"tooltip": true,
+		"return-type": "json",
+		"exec": "unset p t c; p=$(iw dev wlan0 link | awk '/signal:/{print $2}'); t=$(iw dev wlan0 link | awk '/RX:/{rx=$2} /TX:/{tx=$2} END{print rx+tx}' | numfmt --to=iec-i --suffix=B); [ $p -ge -80 ] && c=critical; [ $p -ge -55 ] && c=warning; echo \"{\\\"text\\\":\\\"\\\",\\\"class\\\":\\\"$c\\\",\\\"tooltip\\\":\\\"Penggunaan Data: $t\\\"}\"",
+		"interval": 2
+	},
+	"custom/temperature": {
+		"format": "",
+		"tooltip": true,
+		"return-type": "json",
+		"exec": "~/.config/waybar/script-waybar/temperature.sh",
+		"interval": 2
+	},
+	"custom/notif": {
+		"format": "",
+		"tooltip-format": "Click_Left: Show Notifications | Click_Right: Do Not Disturb",
+		"return-type": "json",
+		"exec":"unset p c; [ $(swaync-client -D) = \"true\" ] && c=critical; p=$(swaync-client -c); [ $p -gt 0 ] && c=warning; echo \"{\\\"text\\\":\\\"\\\",\\\"class\\\":\\\"$c\\\"}\"",
+		"on-click": "swaync-client -t",
+		"on-click-right": "[ $(swaync-client -d) = \"false\" ] && notify-send \"Notifications ON\"",
+		"interval": 2
+	},
+	"custom/wofi": {
+		"format": "",
+		"tooltip-format": "Menu Applications",
+		"on-click": "wofi --show drun",
+		"on-click-right": "wofi --show drun"
+	},
+	"custom/term": {
+		"format": "",
+		"tooltip-format": "Kitty Terminal",
+		"on-click": "kitty"
+	},
+	"hyprland/workspaces": {
+		"format": "{id}",
+		"on-click": "activate",
+		"persistent-workspaces": {
+			"*": [1,2,3,4,5]
+		}
+	},
+	"hyprland/window": {
+		"format": "{}",
+		"max-length": 40
+	},
+	"custom/minimize": {
+		"format": "_",
+		"tooltip-format": "Floating Window\nmove    : SUPER + hold mouse left\nresize : SUPER + hold mouse right",
+		"on-click": "hyprctl dispatch togglefloating"
+	},
+	"custom/fullscreen": {
+                "format": "󰊓",
+                "tooltip-format": "Fullscreen Window",
+                "on-click": "hyprctl dispatch fullscreen 1"
+        },
+	"custom/close": {
+		"format": "󰅖",
+		"tooltip-format": "Close Window Active",
+		"on-click": "hyprctl dispatch killactive",
+		"interval": "once"
+	},
+	"clock": {
+		"timezone": "Asia/Jakarta",
+		"format": " {:%H:%M}",
+		"tooltip-format": "{:%A,%d %b %Y\n     %Hh:%Mm:%Ss}",
+		"interval": 1
+	},
+	"custom/disk": {
+		"format": "󰋊",
+		"tooltip": true,
+		"return-type": "json",
+		"exec": "unset u t c p; u=$(df -h / | awk 'NR==2{print $3}'); t=$(df -h / | awk 'NR==2{print $2}'); p=$(df -h / | awk 'NR==2{print $5+0}'); if [ $p -ge 850 ];then c=critical; elif [ $p -ge 65 ];then c=warning; fi; echo \"{\\\"text\\\":\\\"\\\",\\\"class\\\":\\\"$c\\\",\\\"tooltip\\\":\\\"Storage used $u | total $t\\\"}\"",
+		"interval": 30
+	},
+	"custom/cpu": {
+		"format": "",
+		"tooltip": true,
+		"return-type": "json",
+		"exec":"unset p c; p=$(top -bn1 | grep \"Cpu(s)\" | awk '{print 100 - $8}' | cut -d '.' -f 1); if [ $p -ge 85 ];then c=critical; elif [ $p -ge 65 ];then c=warning; fi; echo \"{\\\"text\\\":\\\"\\\",\\\"class\\\":\\\"$c\\\",\\\"tooltip\\\":\\\"Penggunaan Cpu: ${p}%\\\"}\"",
+		"interval": 5
+	},
+	"custom/memory": {
+		"format": "",
+		"tooltip": true,
+		"return-type": "json",
+		"exec": "unset p t c; p=$(free -m | awk 'NR==2{print $3}'); t=$(free -h | awk 'NR==2{print $2}'); if [ $p -ge 6000 ];then c=critical; elif [ $p -ge 4000 ];then c=warning; fi; p=$(free -h | awk 'NR==2{print $3}'); echo \"{\\\"text\\\":\\\"\\\",\\\"class\\\":\\\"$c\\\",\\\"tooltip\\\":\\\"Ram used $p | Total $t\\\"}\"",
+		"interval": 3
+	},
+	"network": {
+		"format-wifi": "",
+		"format-disconnected": "",
+		"tooltip": false,
+		"interval": 1
+	},
+	"custom/copypaste": {
+                "format": "",
+                "tooltip-format": "Copy Click Left Or Paste Click Right",
+		"return-type": "json",
+		"exec": "unset c; [ \"$(wl-paste -n)\" ] && c=warning; echo \"{\\\"text\\\":\\\"\\\",\\\"class\\\":\\\"$c\\\"}\"",
+                "on-click": "wl-paste -p -n | wl-copy",
+                "on-click-right": "ydotool key 29:1 42:1 47:1 47:0 42:0 29:0 && echo tekan; wl-copy \"\"",
+                "interval": 1
+        },
+	"custom/calendar": {
+		"format": "󰸗",
+		"tooltip-format": "Calendar",
+		"on-click": "zenity --calendar"
+	},
+	"bluetooth": {
+		"format": "󰊲",
+		"format-disabled": "󰊱",
+		"format-connected": "󰊴",
+		"tooltip-format-off": "Bluetooth Off",
+		"tooltip-format-on": "Bluetooth No Connection",
+		"tooltip-format-connected": "Bluetooth Connected: {device_alias} | Battery: {device_battery_percentage}%",
+		"on-click": "blueman-manager",
+		"on-click-right": "bluetoothctl power off"
+	},
+	"pulseaudio": {
+		"format": "󰖀",
+		"format-muted": "󰖁",
+		"on-click": "~/.config/waybar/script-waybar/volume.sh",
+		"on-click-right": "pavucontrol",
+		"tooltip-format": "Volume : {volume}%"
+	},
+	"battery": {
+		"states": {
+			"warning": 30,
+			"critical": 10
+		},
+		"format": "{icon}",
+		"format-plugged": "󰚥",
+		"format-charging": "󰂄",
+		"format-full": "󰁹",
+		"format-icons": ["󰂎","󰁺","󰁻","󰁼","󰁽","󰁾","󰁿","󰂀","󰂁","󰂂"],
+		"tooltip-format": "Battery {capacity}% | use {timeTo} | {power}W",
+		"tooltip-format-charging": "Battery Charging {capacity}% | Daya Masuk {power}W",
+		"tooltip-format-full": "Battery {capacity} Full",
+	},
+        "custom/powermenu": {
+		"format": "",
+		"tooltip": false,
+		"on-click": "wlogout"
+	}
+}
+

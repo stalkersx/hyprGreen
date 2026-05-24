@@ -1,0 +1,55 @@
+* {
+	background: transparent;
+	font-size: 16px;
+	all: unset;
+}
+window {
+    background-color: rgba(30, 30, 46, 0.8);
+}
+
+button {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 25%;
+    box-shadow: none;
+    border: none;
+    border-radius: 50px;
+    margin: 5px;
+    padding: 5px 0;
+}
+#logout {
+    background-image: image(url("/home/crazysx/.config/wlogout/icons/logout.png"));
+}
+#logout:hover {
+    background-image: image(url("/home/crazysx/.config/wlogout/icons/logout-hover.png"));
+}
+#suspend {
+    background-image: image(url("/home/crazysx/.config/wlogout/icons/sleep.png"));
+} 
+#suspend:hover {
+    background-image: image(url("/home/crazysx/.config/wlogout/icons/sleep-hover.png"));
+}
+#shutdown {
+    background-image: image(url("/home/crazysx/.config/wlogout/icons/power.png"));
+}
+#shutdown:hover {
+    background-image: image(url("/home/crazysx/.config/wlogout/icons/power-hover.png"));
+}
+#reboot {
+    background-image: image(url("/home/crazysx/.config/wlogout/icons/restart.png"));
+}
+#reboot:hover {
+    background-image: image(url("/home/crazysx/.config/wlogout/icons/restart-hover.png"));
+}
+#hibernate {
+    background-image: image(url("/home/crazysx/.config/wlogout/icons/hibernate.png"));
+}
+#hibernate:hover {
+    background-image: image(url("/home/crazysx/.config/wlogout/icons/hibernate-hover.png"));
+}
+#kunci {
+    background-image: image(url("/home/crazysx/.config/wlogout/icons/lock.png"));
+}
+#kunci:hover {
+    background-image: image(url("/home/crazysx/.config/wlogout/icons/lock-hover1.png"));
+}
