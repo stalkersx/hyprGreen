@@ -1,0 +1,18 @@
+{
+    "include": [
+	"~/.config/waybar/tool1.jsonc",
+	"~/.config/waybar/tool2.jsonc",
+	"~/.config/waybar/tool3.jsonc",
+	"~/.config/waybar/tool4.jsonc",
+	"~/.config/waybar/tool5.jsonc",
+    ],
+    "layer": "top",
+    "position": "top",
+    "height": 10,
+    "modules-left": ["custom/showhide", "group/menuTool1", "group/menuTool2", "group/menuTool3", "group/menuTool4", "group/menuTool5"],
+    "custom/showhide": {
+        "format": "",
+        "on-click": "exec bash ~/.config/waybar/script-waybar/sidebar.sh hide",
+        "tooltip": false
+    }
+}

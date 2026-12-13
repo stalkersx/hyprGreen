@@ -1,0 +1,1796 @@
+/*font using*/
+* {
+        font-family: "JetBrainsMono Nerd Font", sans-serif;
+        font-size: 13px;
+}
+/*bar*/
+window#waybar {
+        background: rgba(13, 13, 13, 0.1);
+        color: #00ff00;
+        border: none;
+}
+#custom-showhide {
+        margin-right: 7px;
+        color: #00ff00;
+        font-size: 12px;
+        background: transparent;
+        border: none;
+}
+#custom-tool {
+        font-size: 10px;
+}
+#menuTool1, #menuTool2, #menuTool3, #menuTool4, #menuTool5, #menuTool6 {
+        padding: 3px 3px;
+        color: #00ff00;
+        background: transparent;
+        border: none;
+}
+
+/*tool style*/
+#custom-ffuf {
+        background-image: url("/usr/share/icons/Flat-Remix-Blue-Dark/apps/scalable/ffuf.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-aircrack-ng {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-aircrack-ng.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-amass {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-amass.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-arp-scan {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-arp-scan.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-arping {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-arping.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-arpspoof {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-arpspoof.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-atk6-thcping6 {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-atk6-thcping6.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-autopsy {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-autopsy.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-BackTrackMode {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-backtrack.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-binwalk {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-binwalk.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-binwalk3 {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-binwalk3.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-blkcalc {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-blkcalc.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-blkcat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-blkcat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-blkls {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-blkls.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-blkstat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-blkstat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-bloodhound-python {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-bloodhound-python.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-KaliBugs {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-bugs.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-bulk_extractor {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-bulk_extractor.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-bully {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-bully.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-burpsuite {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-burpsuite.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-cadaver {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-cadaver.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-cewl {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-cewl.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-chntpw {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-chntpw.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-clang {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-clang.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-commix {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-commix.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-crackmapexec {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-crackmapexec.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-creddump7 {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-creddump7.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-crunch {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-crunch.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-cryptsetup {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-cryptsetup.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-cutycapt {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-cutycapt.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-davtest {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-davtest.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-dbd {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-dbd.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-dirb {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-dirbuster.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-dirbuster {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-dirbuster.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-dmitry {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-dmitry.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-dns-rebind {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-dns-rebind.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-dns2tcpc {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-dns2tcpc.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-dns2tcpd {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-dns2tcpd.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-dnschef {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-dnschef.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-dnsenum {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-dnsenum.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-dnsmap {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-dnsmap.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-dnsrecon {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-dnsrecon.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+/*font using*/
+* {
+        font-family: "JetBrainsMono Nerd Font", sans-serif;
+        font-size: 13px;
+}
+/*bar*/
+window#waybar {
+        background: rgba(13, 13, 13, 0.1);
+        color: #00ff00;
+        border: none;
+}
+#custom-showhide {
+        margin-right: 7px;
+        color: #00ff00;
+        font-size: 12px;
+        background: transparent;
+        border: none;
+}
+#custom-tool {
+        font-size: 10px;
+}
+#menuTool1, #menuTool2, #menuTool3, #menuTool4, #menuTool5, #menuTool6 {
+        padding: 3px 3px;
+        color: #00ff00;
+        background: transparent;
+        border: none;
+}
+
+/*tool style*/
+#custom-KaliDocs {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-docs.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-dsniff {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-dsniff.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-enum4linux {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-enum4linux.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-evil-winrm {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-evil-winrm-py.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-exe2hex {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-exe2hex.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-eyewitness {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-eyewitness.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-faraday-start {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-faraday-start.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-faraday-stop {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-faraday-stop.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-fern-wifi-cracker {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-fern-wifi-cracker.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-feroxbuster {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-feroxbuster.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-ffind {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-ffind.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-ffuf {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-ffuf.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-fierce {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-fierce.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-fls {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-fls.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-KaliForums {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-forums.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-fping {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-fping.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-fsstat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-fsstat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-gdb {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-gdb.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-generic_chunked {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-generic_chunked.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-generic_listen_tcp {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-generic_listen_tcp.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-generic_send_tcp {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-generic_send_tcp.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-generic_send_udp {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-generic_send_udp.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-gobuster {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-gobuster.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-gophish-start {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-gophish-start.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-gophish-stop {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-gophish-stop.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-KaliHalloweenMode {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-halloween.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-hash-identifier {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-hash-identifier.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-hashcat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-hashcat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-hashdeep {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-hashdeep.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-hashid {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-hashid.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-hfind {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-hfind.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-KaliHiDPIMode {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-hidpi-mode.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-hping3 {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-hping3.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-hydra {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-hydra.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-icat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-icat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-ifind {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-ifind.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-ike-scan {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-ike-scan.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-ils {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-ils.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-img_cat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-img_cat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-img_stat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-img_stat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-impacket-mssqlclient {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-impacket-mssqlclient.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-impacket-psexec {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-impacket-psexec.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+/*font using*/
+* {
+        font-family: "JetBrainsMono Nerd Font", sans-serif;
+        font-size: 13px;
+}
+/*bar*/
+window#waybar {
+        background: rgba(13, 13, 13, 0.1);
+        color: #00ff00;
+        border: none;
+}
+#custom-showhide {
+        margin-right: 7px;
+        color: #00ff00;
+        font-size: 12px;
+        background: transparent;
+        border: none;
+}
+#custom-tool {
+        font-size: 10px;
+}
+#menuTool1, #menuTool2, #menuTool3, #menuTool4, #menuTool5, #menuTool6 {
+        padding: 3px 3px;
+        color: #00ff00;
+        background: transparent;
+        border: none;
+}
+
+/*tool style*/
+#custom-impacket-scripts {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-impacket-scripts.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-impacket-smbexec {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-impacket-smbexec.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-impacket-smbserver {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-impacket-smbserver.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-iodine-client-start {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-iodine-client-start.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-istat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-istat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-jcat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-jcat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-jls {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-jls.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-john {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-johnny.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-kismet {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-kismet.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-laudanum {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-laudanum.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-lbd {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-lbd.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-legion {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-legion.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-linpeas {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-linpeas.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-macchanger {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-macchanger.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-mactime {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-mactime.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-magicrescue {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-magicrescue.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-masscan {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-masscan.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-medusa {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-medusa.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-metasploit-framework {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-metasploit-framework.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-mimikatz {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-mimikatz.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-miredo {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-miredo.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-mitmproxy {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-mitmproxy.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-mmcat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-mmcat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-mmls {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-mmls.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-mmstat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-mmstat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-msf-nasm_shell {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-msf-nasm_shell.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-msfpc {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-msfpc.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-msfvenom {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-msfvenom.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-mysql {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-mysql.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-nbtscan {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-nbtscan.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-ncrack {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-ncrack.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-netcat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-netcat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-netdiscover {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-netdiscover.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-netexec {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-netexec.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-NetHunter {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-nethunter.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-netmask {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-netmask.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-netsniff-ng {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-netsniff-ng.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-nikto {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-nikto.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-nmap {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-nmap.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-nuclei {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-nuclei.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-onesixtyone {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-onesixtyone.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-ophcrack-cli {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-ophcrack-cli.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+/*font using*/
+* {
+        font-family: "JetBrainsMono Nerd Font", sans-serif;
+        font-size: 13px;
+}
+/*bar*/
+window#waybar {
+        background: rgba(13, 13, 13, 0.1);
+        color: #00ff00;
+        border: none;
+}
+#custom-showhide {
+        margin-right: 7px;
+        color: #00ff00;
+        font-size: 12px;
+        background: transparent;
+        border: none;
+}
+#custom-tool {
+        font-size: 10px;
+}
+#menuTool1, #menuTool2, #menuTool3, #menuTool4, #menuTool5, #menuTool6 {
+        padding: 3px 3px;
+        color: #00ff00;
+        background: transparent;
+        border: none;
+}
+
+/*tool style*/
+#custom-passing-the-hash {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-passing-the-hash.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-patator {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-patator.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-pdf-parser {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-pdf-parser.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-pdfid {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-pdfid.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-peass {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-peass.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-photorec {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-photorec.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-pipal {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-pipal.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-pixiewps {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-pixiewps.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-powershell-empire {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-powershell-empire.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-powersploit {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-powersploit.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-proxychains4 {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-proxychains4.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-proxytunnel {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-proxytunnel.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-ptunnel {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-ptunnel.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-pwnat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-pwnat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-PowerShell {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-pwsh.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-pyinstaller {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-pyinstaller.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-radare2 {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-radare2.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-rdesktop {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-rdesktop.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-reaver {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-reaver.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-recon-ng {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-recon-ng.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-recordmydesktop {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-recordmydesktop.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-responder {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-responder.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-rsmangler {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-rsmangler.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-samdump2 {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-samdump2.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-sbd {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-sbd.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-scalpel {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-scalpel.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-scapy {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-scapy.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-scrounge-ntfs {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-scrounge-ntfs.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-searchsploit {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-searchsploit.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-setoolkit {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-setoolkit.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-sigfind {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-sigfind.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-skipfish {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-skipfish.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-smbclient {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-smbclient.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-smbmap {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-smbmap.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-smtp-user-enum {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-smtp-user-enum.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-snmp-check {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-snmp-check.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-socat {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-socat.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-sorter {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-sorter.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-spiderfoot-cli {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-spiderfoot-cli.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-spiderfoot {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-spiderfoot.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-sqlmap {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-sqlmap.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+
+#custom-srch_strings {
+        background-image: url("/usr/share/icons/hicolor/scalable/apps/kali-srch_strings.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+        min-width: 14px;
+        margin-left: 8px;
+        margin-right: 8px;
+}
+

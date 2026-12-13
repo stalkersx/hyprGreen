@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=crackmapexec
+Comment=Swiss army knife for pentesting networks
+Exec=/usr/share/kali-menu/exec-in-shell "crackmapexec -h"
+Icon=kali-crackmapexec
+StartupNotify=false
+Terminal=true
+Type=Application
+Categories=kali-pass-the-hash;kali-brute-force;kali-network-share-discovery;kali-pass-the-hash;kali-lateral-movement;kali-application-layer-protocol
+X-Kali-Package=crackmapexec

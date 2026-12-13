@@ -1,10 +1,40 @@
 {
+	"include": [ "~/.config/waybar/app.jsonc" ],
 	"layer": "top",
 	"position": "top",
         "height": 10,
-	"modules-left": ["custom/wofi", "custom/term", "custom/minimize", "custom/fullscreen", "custom/close", "clock", "hyprland/window"],
-	"modules-center": ["hyprland/workspaces"],
-	"modules-right": ["custom/temperature", "custom/wifi", "custom/disk", "custom/memory", "custom/cpu", "battery", "tray", "custom/copypaste", "custom/calendar", "bluetooth", "pulseaudio", "custom/notif", "custom/powermenu"],
+	"modules-left": ["custom/wofi", "group/menuApp", "custom/term", "custom/minimize", "custom/fullscreen", "custom/close", "clock", "custom/showhide", "hyprland/window"],
+	"modules-center": ["custom/ws1", "custom/ws2", "custom/ws3", "custom/ws4", "custom/ws5"],
+	"modules-right": ["custom/Pcava", "custom/temperature", "custom/wifi", "custom/disk", "custom/memory", "custom/cpu", "battery", "group/menuTray", "custom/copypaste", "custom/calendar", "bluetooth", "pulseaudio", "custom/notif", "custom/powermenu"],
+
+	"group/menuTray": {
+		"orientation": "horizontal",
+		"drawer": {
+			"transition-duration": 500,
+			"transition-left-to-right": true
+		},
+		"modules": [
+			"custom/menuTray",
+			"tray",
+		]
+	},
+
+	"custom/menuTray": {
+		"format": "",
+		"tooltip": false
+	},
+
+	"custom/Pcava": {
+		"format": "{}",
+		"exec": "bash ~/.config/cava/scripts/cava.sh",
+		"tooltip": false
+	},
+
+	"custom/showhide": {
+		"format": "",
+		"on-click": "exec ~/.config/waybar/script-waybar/sidebar.sh show",
+		"tooltip": false
+	},
 
 	"custom/wifi": {
 		"format": "⇅",
@@ -17,7 +47,7 @@
 		"format": "",
 		"tooltip": true,
 		"return-type": "json",
-		"exec": "~/.config/waybar/script-waybar/temperature.sh",
+		"exec": "bash ~/.config/waybar/script-waybar/temperature.sh",
 		"interval": 2
 	},
 	"custom/notif": {
@@ -31,22 +61,20 @@
 	},
 	"custom/wofi": {
 		"format": "",
-		"tooltip-format": "Menu Applications",
+		"tooltip-format": "Menu Applications\nClose : Click Right",
 		"on-click": "wofi --show drun",
-		"on-click-right": "wofi --show drun"
+		"on-click-right": "pkill wofi"
 	},
 	"custom/term": {
 		"format": "",
-		"tooltip-format": "Kitty Terminal",
-		"on-click": "kitty"
+		"tooltip-format": "Foot Terminal",
+		"on-click": "foot"
 	},
-	"hyprland/workspaces": {
-		"format": "{id}",
-		"on-click": "activate",
-		"persistent-workspaces": {
-			"*": [1,2,3,4,5]
-		}
-	},
+	"custom/ws1": { "format": "{}", "return-type": "json", "interval": 1, "signal": 8, "exec": "bash ~/.config/waybar/script-waybar/workspace-active.sh 1", "on-click": "exec ~/.config/waybar/script-waybar/workspace.sh 1", "tooltip": false },
+	"custom/ws2": { "format": "{}", "return-type": "json", "interval": 1, "signal": 8, "exec": "bash ~/.config/waybar/script-waybar/workspace-active.sh 2", "on-click": "exec ~/.config/waybar/script-waybar/workspace.sh 2", "tooltip": false },
+	"custom/ws3": { "format": "{}", "return-type": "json", "interval": 1, "signal": 8, "exec": "bash ~/.config/waybar/script-waybar/workspace-active.sh 3", "on-click": "exec ~/.config/waybar/script-waybar/workspace.sh 3", "tooltip": false },
+	"custom/ws4": { "format": "{}", "return-type": "json", "interval": 1, "signal": 8, "exec": "bash ~/.config/waybar/script-waybar/workspace-active.sh 4", "on-click": "exec ~/.config/waybar/script-waybar/workspace.sh 4", "tooltip": false },
+	"custom/ws5": { "format": "{}", "return-type": "json", "interval": 1, "signal": 8, "exec": "bash ~/.config/waybar/script-waybar/workspace-active.sh 5", "on-click": "exec ~/.config/waybar/script-waybar/workspace.sh 5", "tooltip": false },
 	"hyprland/window": {
 		"format": "{}",
 		"max-length": 40
@@ -54,18 +82,17 @@
 	"custom/minimize": {
 		"format": "_",
 		"tooltip-format": "Floating Window\nmove    : SUPER + hold mouse left\nresize : SUPER + hold mouse right",
-		"on-click": "hyprctl dispatch togglefloating"
+		"on-click": "exec ~/.config/waybar/script-waybar/win-set.sh floating"
 	},
 	"custom/fullscreen": {
                 "format": "󰊓",
                 "tooltip-format": "Fullscreen Window",
-                "on-click": "hyprctl dispatch fullscreen 1"
+                "on-click": "exec ~/.config/waybar/script-waybar/win-set.sh fullscreen"
         },
 	"custom/close": {
 		"format": "󰅖",
 		"tooltip-format": "Close Window Active",
-		"on-click": "hyprctl dispatch killactive",
-		"interval": "once"
+		"on-click": "exec ~/.config/waybar/script-waybar/win-set.sh close"
 	},
 	"clock": {
 		"timezone": "Asia/Jakarta",

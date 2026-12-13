@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=faraday-start
+Comment=Collaborative Penetration Test IDE
+Exec=/usr/share/kali-menu/exec-in-shell "faraday-start"
+Icon=kali-faraday-start
+StartupNotify=false
+Terminal=true
+Type=Application
+Categories=kali-reporting-tools;kali-system-services
+X-Kali-Package=faraday

@@ -1,3 +1,5 @@
+@import url("style-app.css");
+
 /*font using*/
 * {
 	font-family: "JetBrainsMono Nerd Font", sans-serif;
@@ -10,15 +12,15 @@ window#waybar {
 	border: none;
 }
 
-#workspaces button {
-	padding: 2px 8px;
+#custom-showhide, #custom-ws1, #custom-ws2, #custom-ws3, #custom-ws4, #custom-ws5 {
+	padding: 2px 5px;
 	color: #00ff00;
-	font-size: 5px;
+	font-size: 12px;
 	background: transparent;
 	border: none;
 }
 
-#workspaces button.active {
+#custom-ws1.active, #custom-ws2.active, #custom-ws3.active, #custom-ws4.active, #custom-ws5.active {
 	background: #00ff00;
 	color: #0d0d0d;
 	border-radius: 50px;
@@ -36,10 +38,10 @@ window#waybar {
 	color: #f38ba8;
 }
 /*border left close*/
-#tray { padding-left: 6px; }
-#custom-wofi { padding-right: 10px; padding-left: 15px; }
+#custom-menuTray { font-size: 10px; padding-left: 10px; padding-right: 8px; }
+#custom-wofi { padding-right: 6px; padding-left: 15px; }
 #custom-temperature { padding-left: 14px; padding-right: 4px; }
-#custom-temperature, #tray, #custom-wofi {
+#custom-temperature, #custom-wofi, #menuTray {
         border: 2px solid #00ff00;
         border-right: none;
         border-radius: 50px 0 0 50px;
@@ -88,9 +90,18 @@ window#waybar {
 }
 /*all icon zoom size*/
 * :hover {
-	font-size: 18px;
+	font-size: 16px;
 }
 /*distance all tray*/
 #tray * {
 	margin: 3px;
 }
+
+/*cava bar*/
+#custom-Pcava {
+	padding-right: 10px;
+	font-size: 14px;
+	background: transparent;
+}
+
+/*edit terakhir*/

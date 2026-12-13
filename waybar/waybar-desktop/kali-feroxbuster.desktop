@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=feroxbuster
+Comment=Manual page for feroxbuster 2.13.1
+Exec=/usr/share/kali-menu/exec-in-shell "feroxbuster -h"
+Icon=kali-feroxbuster
+StartupNotify=false
+Terminal=true
+Type=Application
+Categories=kali-web-scanning
+X-Kali-Package=feroxbuster

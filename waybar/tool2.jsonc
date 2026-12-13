@@ -1,0 +1,313 @@
+{
+        "group/menuTool2": {
+                "orientation": "horizontal",
+                "drawer": {
+                        "transition-duration": 500,
+                        "transition-left-to-right": true
+                },
+                "modules": [
+			"custom/tool",
+			"custom/KaliDocs",
+			"custom/dsniff",
+			"custom/enum4linux",
+			"custom/evil-winrm",
+			"custom/exe2hex",
+			"custom/eyewitness",
+			"custom/faraday-start",
+			"custom/faraday-stop",
+			"custom/fern-wifi-cracker",
+			"custom/feroxbuster",
+			"custom/ffind",
+			"custom/ffuf",
+			"custom/fierce",
+			"custom/fls",
+			"custom/KaliForums",
+			"custom/fping",
+			"custom/fsstat",
+			"custom/gdb",
+			"custom/generic_chunked",
+			"custom/generic_listen_tcp",
+			"custom/generic_send_tcp",
+			"custom/generic_send_udp",
+			"custom/gobuster",
+			"custom/gophish-start",
+			"custom/gophish-stop",
+			"custom/KaliHalloweenMode",
+			"custom/hash-identifier",
+			"custom/hashcat",
+			"custom/hashdeep",
+			"custom/hashid",
+			"custom/hfind",
+			"custom/KaliHiDPIMode",
+			"custom/hping3",
+			"custom/hydra",
+			"custom/icat",
+			"custom/ifind",
+			"custom/ike-scan",
+			"custom/ils",
+			"custom/img_cat",
+			"custom/img_stat",
+			"custom/impacket-mssqlclient",
+			"custom/impacket-psexec",
+                ],
+        },
+
+        "custom/tool": {
+                "format": "",
+		"on-click": "exec foot -H ~/.config/waybar/script-waybar/waybar-tool.sh",
+                "tooltip-format": "Custom tools"
+        },
+
+	 "custom/KaliDocs": {
+                "format": " ",
+                "on-click": "exec foot -H x-www-browser https://www.kali.org/docs/",
+                "tooltip-format": "KaliDocs"
+        },
+
+	 "custom/dsniff": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"dsniff -h\"",
+                "tooltip-format": "dsniff"
+        },
+
+	 "custom/enum4linux": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"enum4linux -h\"",
+                "tooltip-format": "enum4linux"
+        },
+
+	 "custom/evil-winrm": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"evil-winrm -h\"",
+                "tooltip-format": "evil-winrm"
+        },
+
+	 "custom/exe2hex": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"exe2hex -h\"",
+                "tooltip-format": "exe2hex"
+        },
+
+	 "custom/eyewitness": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"eyewitness -h\"",
+                "tooltip-format": "eyewitness"
+        },
+
+	 "custom/faraday-start": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"faraday-start\"",
+                "tooltip-format": "faraday-start"
+        },
+
+	 "custom/faraday-stop": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"faraday-stop\"",
+                "tooltip-format": "faraday-stop"
+        },
+
+	 "custom/fern-wifi-cracker": {
+                "format": " ",
+                "on-click": "exec foot -H pkexec fern-wifi-cracker",
+                "tooltip-format": "fern-wifi-cracker"
+        },
+
+	 "custom/feroxbuster": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"feroxbuster -h\"",
+                "tooltip-format": "feroxbuster"
+        },
+
+	 "custom/ffind": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"ffind\"",
+                "tooltip-format": "ffind"
+        },
+
+	 "custom/ffuf": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"ffuf -h\"",
+                "tooltip-format": "ffuf"
+        },
+
+	 "custom/fierce": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"fierce -h\"",
+                "tooltip-format": "fierce"
+        },
+
+	 "custom/fls": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"fls\"",
+                "tooltip-format": "fls"
+        },
+
+	 "custom/KaliForums": {
+                "format": " ",
+                "on-click": "exec foot -H x-www-browser https://forums.kali.org/",
+                "tooltip-format": "KaliForums"
+        },
+
+	 "custom/fping": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"fping -h\"",
+                "tooltip-format": "fping"
+        },
+
+	 "custom/fsstat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"fsstat\"",
+                "tooltip-format": "fsstat"
+        },
+
+	 "custom/gdb": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"gdb\"",
+                "tooltip-format": "gdb"
+        },
+
+	 "custom/generic_chunked": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"generic_chunked\"",
+                "tooltip-format": "generic_chunked"
+        },
+
+	 "custom/generic_listen_tcp": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"generic_listen_tcp\"",
+                "tooltip-format": "generic_listen_tcp"
+        },
+
+	 "custom/generic_send_tcp": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"generic_send_tcp\"",
+                "tooltip-format": "generic_send_tcp"
+        },
+
+	 "custom/generic_send_udp": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"generic_send_udp\"",
+                "tooltip-format": "generic_send_udp"
+        },
+
+	 "custom/gobuster": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"gobuster help\"",
+                "tooltip-format": "gobuster"
+        },
+
+	 "custom/gophish-start": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"gophish-start\"",
+                "tooltip-format": "gophish-start"
+        },
+
+	 "custom/gophish-stop": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"gophish-stop\"",
+                "tooltip-format": "gophish-stop"
+        },
+
+	 "custom/KaliHalloweenMode": {
+                "format": " ",
+                "on-click": "exec foot -H kali-undercover --halloween",
+                "tooltip-format": "KaliHalloweenMode"
+        },
+
+	 "custom/hash-identifier": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"hash-identifier\"",
+                "tooltip-format": "hash-identifier"
+        },
+
+	 "custom/hashcat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"hashcat -h\"",
+                "tooltip-format": "hashcat"
+        },
+
+	 "custom/hashdeep": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"hashdeep -h\"",
+                "tooltip-format": "hashdeep"
+        },
+
+	 "custom/hashid": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"hashid -h\"",
+                "tooltip-format": "hashid"
+        },
+
+	 "custom/hfind": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"hfind\"",
+                "tooltip-format": "hfind"
+        },
+
+	 "custom/KaliHiDPIMode": {
+                "format": " ",
+                "on-click": "exec foot -H kali-hidpi-mode",
+                "tooltip-format": "KaliHiDPIMode"
+        },
+
+	 "custom/hping3": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"hping3 -h\"",
+                "tooltip-format": "hping3"
+        },
+
+	 "custom/hydra": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"/usr/share/kali-menu/helper-scripts/hydra.sh\"",
+                "tooltip-format": "hydra"
+        },
+
+	 "custom/icat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"icat\"",
+                "tooltip-format": "icat"
+        },
+
+	 "custom/ifind": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"ifind\"",
+                "tooltip-format": "ifind"
+        },
+
+	 "custom/ike-scan": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"ike-scan -h\"",
+                "tooltip-format": "ike-scan"
+        },
+
+	 "custom/ils": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"ils\"",
+                "tooltip-format": "ils"
+        },
+
+	 "custom/img_cat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"img_cat\"",
+                "tooltip-format": "img_cat"
+        },
+
+	 "custom/img_stat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"img_stat\"",
+                "tooltip-format": "img_stat"
+        },
+
+	 "custom/impacket-mssqlclient": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"impacket-mssqlclient -h\"",
+                "tooltip-format": "impacket-mssqlclient"
+        },
+
+	 "custom/impacket-psexec": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"impacket-psexec -h\"",
+                "tooltip-format": "impacket-psexec"
+        },
+
+}

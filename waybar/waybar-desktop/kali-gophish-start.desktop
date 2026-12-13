@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=gophish-start
+Comment=Open-Source Phishing Toolkit
+Exec=/usr/share/kali-menu/exec-in-shell "gophish-start"
+Icon=kali-gophish-start
+StartupNotify=false
+Terminal=true
+Type=Application
+Categories=kali-initial-access;kali-system-services
+X-Kali-Package=gophish

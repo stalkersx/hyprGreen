@@ -1,0 +1,313 @@
+{
+        "group/menuTool4": {
+                "orientation": "horizontal",
+                "drawer": {
+                        "transition-duration": 500,
+                        "transition-left-to-right": true
+                },
+                "modules": [
+			"custom/tool",
+			"custom/passing-the-hash",
+			"custom/patator",
+			"custom/pdf-parser",
+			"custom/pdfid",
+			"custom/peass",
+			"custom/photorec",
+			"custom/pipal",
+			"custom/pixiewps",
+			"custom/powershell-empire",
+			"custom/powersploit",
+			"custom/proxychains4",
+			"custom/proxytunnel",
+			"custom/ptunnel",
+			"custom/pwnat",
+			"custom/PowerShell",
+			"custom/pyinstaller",
+			"custom/radare2",
+			"custom/rdesktop",
+			"custom/reaver",
+			"custom/recon-ng",
+			"custom/recordmydesktop",
+			"custom/responder",
+			"custom/rsmangler",
+			"custom/samdump2",
+			"custom/sbd",
+			"custom/scalpel",
+			"custom/scapy",
+			"custom/scrounge-ntfs",
+			"custom/searchsploit",
+			"custom/setoolkit",
+			"custom/sigfind",
+			"custom/skipfish",
+			"custom/smbclient",
+			"custom/smbmap",
+			"custom/smtp-user-enum",
+			"custom/snmp-check",
+			"custom/socat",
+			"custom/sorter",
+			"custom/spiderfoot-cli",
+			"custom/spiderfoot",
+			"custom/sqlmap",
+			"custom/srch_strings",
+                ],
+        },
+
+        "custom/tool": {
+                "format": "",
+		"on-click": "exec foot -H ~/.config/waybar/script-waybar/waybar-tool.sh",
+                "tooltip-format": "Custom tools"
+        },
+
+	 "custom/passing-the-hash": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"/usr/share/kali-menu/helper-scripts/passing-the-hash.sh\"",
+                "tooltip-format": "passing-the-hash"
+        },
+
+	 "custom/patator": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"patator\"",
+                "tooltip-format": "patator"
+        },
+
+	 "custom/pdf-parser": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"pdf-parser -h\"",
+                "tooltip-format": "pdf-parser"
+        },
+
+	 "custom/pdfid": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"pdfid -h\"",
+                "tooltip-format": "pdfid"
+        },
+
+	 "custom/peass": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"peass\"",
+                "tooltip-format": "peass"
+        },
+
+	 "custom/photorec": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"photorec -h\"",
+                "tooltip-format": "photorec"
+        },
+
+	 "custom/pipal": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"pipal -h\"",
+                "tooltip-format": "pipal"
+        },
+
+	 "custom/pixiewps": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"pixiewps --help\"",
+                "tooltip-format": "pixiewps"
+        },
+
+	 "custom/powershell-empire": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"powershell-empire -h\"",
+                "tooltip-format": "powershell-empire"
+        },
+
+	 "custom/powersploit": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"powersploit\"",
+                "tooltip-format": "powersploit"
+        },
+
+	 "custom/proxychains4": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"proxychains4\"",
+                "tooltip-format": "proxychains4"
+        },
+
+	 "custom/proxytunnel": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"proxytunnel -h\"",
+                "tooltip-format": "proxytunnel"
+        },
+
+	 "custom/ptunnel": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"ptunnel -h\"",
+                "tooltip-format": "ptunnel"
+        },
+
+	 "custom/pwnat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"pwnat -h\"",
+                "tooltip-format": "pwnat"
+        },
+
+	 "custom/PowerShell": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"pwsh\"",
+                "tooltip-format": "PowerShell"
+        },
+
+	 "custom/pyinstaller": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"pyinstaller -h\"",
+                "tooltip-format": "pyinstaller"
+        },
+
+	 "custom/radare2": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"radare2 -h\"",
+                "tooltip-format": "radare2"
+        },
+
+	 "custom/rdesktop": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"rdesktop\"",
+                "tooltip-format": "rdesktop"
+        },
+
+	 "custom/reaver": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"reaver -h\"",
+                "tooltip-format": "reaver"
+        },
+
+	 "custom/recon-ng": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"recon-ng\"",
+                "tooltip-format": "recon-ng"
+        },
+
+	 "custom/recordmydesktop": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"recordmydesktop -h\"",
+                "tooltip-format": "recordmydesktop"
+        },
+
+	 "custom/responder": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"responder -h\"",
+                "tooltip-format": "responder"
+        },
+
+	 "custom/rsmangler": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"rsmangler -h\"",
+                "tooltip-format": "rsmangler"
+        },
+
+	 "custom/samdump2": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"samdump2 -h\"",
+                "tooltip-format": "samdump2"
+        },
+
+	 "custom/sbd": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"sbd -h\"",
+                "tooltip-format": "sbd"
+        },
+
+	 "custom/scalpel": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"scalpel -h\"",
+                "tooltip-format": "scalpel"
+        },
+
+	 "custom/scapy": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"scapy\"",
+                "tooltip-format": "scapy"
+        },
+
+	 "custom/scrounge-ntfs": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"scrounge-ntfs -h\"",
+                "tooltip-format": "scrounge-ntfs"
+        },
+
+	 "custom/searchsploit": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"searchsploit -h\"",
+                "tooltip-format": "searchsploit"
+        },
+
+	 "custom/setoolkit": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"sudo setoolkit\"",
+                "tooltip-format": "setoolkit"
+        },
+
+	 "custom/sigfind": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"sigfind\"",
+                "tooltip-format": "sigfind"
+        },
+
+	 "custom/skipfish": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"skipfish -h\"",
+                "tooltip-format": "skipfish"
+        },
+
+	 "custom/smbclient": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"smbclient\"",
+                "tooltip-format": "smbclient"
+        },
+
+	 "custom/smbmap": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"smbmap -h\"",
+                "tooltip-format": "smbmap"
+        },
+
+	 "custom/smtp-user-enum": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"smtp-user-enum -h\"",
+                "tooltip-format": "smtp-user-enum"
+        },
+
+	 "custom/snmp-check": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"snmp-check -h\"",
+                "tooltip-format": "snmp-check"
+        },
+
+	 "custom/socat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"socat -h\"",
+                "tooltip-format": "socat"
+        },
+
+	 "custom/sorter": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"sorter\"",
+                "tooltip-format": "sorter"
+        },
+
+	 "custom/spiderfoot-cli": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"spiderfoot-cli\"",
+                "tooltip-format": "spiderfoot-cli"
+        },
+
+	 "custom/spiderfoot": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"spiderfoot -h\"",
+                "tooltip-format": "spiderfoot"
+        },
+
+	 "custom/sqlmap": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"sqlmap --wizard\"",
+                "tooltip-format": "sqlmap"
+        },
+
+	 "custom/srch_strings": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"srch_strings -h\"",
+                "tooltip-format": "srch_strings"
+        },
+
+}

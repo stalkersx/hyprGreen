@@ -1,0 +1,33 @@
+{
+        "group/menuApp": {
+                "orientation": "horizontal",
+                "drawer": {
+                        "transition-duration": 500,
+                        "transition-left-to-right": true
+                },
+                "modules": [
+			"custom/app",
+			"custom/ChromiumWebBrowser",
+			"custom/VisualStudioCode",
+                ],
+        },
+
+        "custom/app": {
+                "format": "",
+		"on-click": "exec foot -H ~/.config/waybar/script-waybar/waybar-app.sh",
+                "tooltip-format": "Applications"
+        },
+
+	 "custom/ChromiumWebBrowser": {
+                "format": " ",
+                "on-click": "exec /usr/bin/chromium %U",
+                "tooltip-format": "ChromiumWebBrowser"
+        },
+
+	 "custom/VisualStudioCode": {
+                "format": " ",
+                "on-click": "exec /usr/share/code/code %F",
+                "tooltip-format": "VisualStudioCode"
+        },
+
+}

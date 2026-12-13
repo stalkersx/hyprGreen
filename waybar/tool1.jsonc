@@ -1,0 +1,313 @@
+{
+        "group/menuTool1": {
+                "orientation": "horizontal",
+                "drawer": {
+                        "transition-duration": 500,
+                        "transition-left-to-right": true
+                },
+                "modules": [
+			"custom/tool",
+			"custom/ffuf",
+			"custom/aircrack-ng",
+			"custom/amass",
+			"custom/arp-scan",
+			"custom/arping",
+			"custom/arpspoof",
+			"custom/atk6-thcping6",
+			"custom/autopsy",
+			"custom/BackTrackMode",
+			"custom/binwalk",
+			"custom/binwalk3",
+			"custom/blkcalc",
+			"custom/blkcat",
+			"custom/blkls",
+			"custom/blkstat",
+			"custom/bloodhound-python",
+			"custom/KaliBugs",
+			"custom/bulk_extractor",
+			"custom/bully",
+			"custom/burpsuite",
+			"custom/cadaver",
+			"custom/cewl",
+			"custom/chntpw",
+			"custom/clang",
+			"custom/commix",
+			"custom/crackmapexec",
+			"custom/creddump7",
+			"custom/crunch",
+			"custom/cryptsetup",
+			"custom/cutycapt",
+			"custom/davtest",
+			"custom/dbd",
+			"custom/dirb",
+			"custom/dirbuster",
+			"custom/dmitry",
+			"custom/dns-rebind",
+			"custom/dns2tcpc",
+			"custom/dns2tcpd",
+			"custom/dnschef",
+			"custom/dnsenum",
+			"custom/dnsmap",
+			"custom/dnsrecon",
+                ],
+        },
+
+        "custom/tool": {
+                "format": "",
+		"on-click": "exec foot -H ~/.config/waybar/script-waybar/waybar-tool.sh",
+                "tooltip-format": "Custom tools"
+        },
+
+	 "custom/ffuf": {
+                "format": " ",
+                "on-click": "exec foot -H ffuf --help",
+                "tooltip-format": "ffuf"
+        },
+
+	 "custom/aircrack-ng": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"aircrack-ng --help\"",
+                "tooltip-format": "aircrack-ng"
+        },
+
+	 "custom/amass": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"amass -h\"",
+                "tooltip-format": "amass"
+        },
+
+	 "custom/arp-scan": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"arp-scan -h\"",
+                "tooltip-format": "arp-scan"
+        },
+
+	 "custom/arping": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"arping --help\"",
+                "tooltip-format": "arping"
+        },
+
+	 "custom/arpspoof": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"sudo arpspoof\"",
+                "tooltip-format": "arpspoof"
+        },
+
+	 "custom/atk6-thcping6": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"atk6-thcping6 -h\"",
+                "tooltip-format": "atk6-thcping6"
+        },
+
+	 "custom/autopsy": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"sudo autopsy\"",
+                "tooltip-format": "autopsy"
+        },
+
+	 "custom/BackTrackMode": {
+                "format": " ",
+                "on-click": "exec foot -H kali-undercover --backtrack",
+                "tooltip-format": "BackTrackMode"
+        },
+
+	 "custom/binwalk": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"binwalk -h\"",
+                "tooltip-format": "binwalk"
+        },
+
+	 "custom/binwalk3": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"binwalk3 -h\"",
+                "tooltip-format": "binwalk3"
+        },
+
+	 "custom/blkcalc": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"blkcalc\"",
+                "tooltip-format": "blkcalc"
+        },
+
+	 "custom/blkcat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"blkcat\"",
+                "tooltip-format": "blkcat"
+        },
+
+	 "custom/blkls": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"blkls\"",
+                "tooltip-format": "blkls"
+        },
+
+	 "custom/blkstat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"blkstat\"",
+                "tooltip-format": "blkstat"
+        },
+
+	 "custom/bloodhound-python": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"bloodhound-python -h\"",
+                "tooltip-format": "bloodhound-python"
+        },
+
+	 "custom/KaliBugs": {
+                "format": " ",
+                "on-click": "exec foot -H x-www-browser https://bugs.kali.org/",
+                "tooltip-format": "KaliBugs"
+        },
+
+	 "custom/bulk_extractor": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"bulk_extractor -h\"",
+                "tooltip-format": "bulk_extractor"
+        },
+
+	 "custom/bully": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"bully -h\"",
+                "tooltip-format": "bully"
+        },
+
+	 "custom/burpsuite": {
+                "format": " ",
+                "on-click": "exec foot -H burpsuite",
+                "tooltip-format": "burpsuite"
+        },
+
+	 "custom/cadaver": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"cadaver\"",
+                "tooltip-format": "cadaver"
+        },
+
+	 "custom/cewl": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"cewl -h\"",
+                "tooltip-format": "cewl"
+        },
+
+	 "custom/chntpw": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"chntpw -h\"",
+                "tooltip-format": "chntpw"
+        },
+
+	 "custom/clang": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"clang --help\"",
+                "tooltip-format": "clang"
+        },
+
+	 "custom/commix": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"commix --wizard\"",
+                "tooltip-format": "commix"
+        },
+
+	 "custom/crackmapexec": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"crackmapexec -h\"",
+                "tooltip-format": "crackmapexec"
+        },
+
+	 "custom/creddump7": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"creddump7\"",
+                "tooltip-format": "creddump7"
+        },
+
+	 "custom/crunch": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"crunch\"",
+                "tooltip-format": "crunch"
+        },
+
+	 "custom/cryptsetup": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"cryptsetup --help\"",
+                "tooltip-format": "cryptsetup"
+        },
+
+	 "custom/cutycapt": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"cutycapt --help\"",
+                "tooltip-format": "cutycapt"
+        },
+
+	 "custom/davtest": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"davtest\"",
+                "tooltip-format": "davtest"
+        },
+
+	 "custom/dbd": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"dbd -h\"",
+                "tooltip-format": "dbd"
+        },
+
+	 "custom/dirb": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"dirb\"",
+                "tooltip-format": "dirb"
+        },
+
+	 "custom/dirbuster": {
+                "format": " ",
+                "on-click": "exec foot -H dirbuster",
+                "tooltip-format": "dirbuster"
+        },
+
+	 "custom/dmitry": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"dmitry\"",
+                "tooltip-format": "dmitry"
+        },
+
+	 "custom/dns-rebind": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"dns-rebind\"",
+                "tooltip-format": "dns-rebind"
+        },
+
+	 "custom/dns2tcpc": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"dns2tcpc\"",
+                "tooltip-format": "dns2tcpc"
+        },
+
+	 "custom/dns2tcpd": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"dns2tcpd\"",
+                "tooltip-format": "dns2tcpd"
+        },
+
+	 "custom/dnschef": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"dnschef -h\"",
+                "tooltip-format": "dnschef"
+        },
+
+	 "custom/dnsenum": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"dnsenum -h\"",
+                "tooltip-format": "dnsenum"
+        },
+
+	 "custom/dnsmap": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"dnsmap\"",
+                "tooltip-format": "dnsmap"
+        },
+
+	 "custom/dnsrecon": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"dnsrecon -h\"",
+                "tooltip-format": "dnsrecon"
+        },
+
+}

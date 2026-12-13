@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=starkiller-start
+Comment=PowerShell and Python post-exploitation agent
+Exec=/usr/share/kali-menu/exec-in-shell "starkiller-start"
+Icon=kali-starkiller-start
+StartupNotify=false
+Terminal=true
+Type=Application
+Categories=kali-command-and-control;kali-system-services
+X-Kali-Package=powershell-empire

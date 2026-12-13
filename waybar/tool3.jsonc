@@ -1,0 +1,313 @@
+{
+        "group/menuTool3": {
+                "orientation": "horizontal",
+                "drawer": {
+                        "transition-duration": 500,
+                        "transition-left-to-right": true
+                },
+                "modules": [
+			"custom/tool",
+			"custom/impacket-scripts",
+			"custom/impacket-smbexec",
+			"custom/impacket-smbserver",
+			"custom/iodine-client-start",
+			"custom/istat",
+			"custom/jcat",
+			"custom/jls",
+			"custom/john",
+			"custom/kismet",
+			"custom/laudanum",
+			"custom/lbd",
+			"custom/legion",
+			"custom/linpeas",
+			"custom/macchanger",
+			"custom/mactime",
+			"custom/magicrescue",
+			"custom/masscan",
+			"custom/medusa",
+			"custom/metasploit-framework",
+			"custom/mimikatz",
+			"custom/miredo",
+			"custom/mitmproxy",
+			"custom/mmcat",
+			"custom/mmls",
+			"custom/mmstat",
+			"custom/msf-nasm_shell",
+			"custom/msfpc",
+			"custom/msfvenom",
+			"custom/mysql",
+			"custom/nbtscan",
+			"custom/ncrack",
+			"custom/netcat",
+			"custom/netdiscover",
+			"custom/netexec",
+			"custom/NetHunter",
+			"custom/netmask",
+			"custom/netsniff-ng",
+			"custom/nikto",
+			"custom/nmap",
+			"custom/nuclei",
+			"custom/onesixtyone",
+			"custom/ophcrack-cli",
+                ],
+        },
+
+        "custom/tool": {
+                "format": "",
+		"on-click": "exec foot -H ~/.config/waybar/script-waybar/waybar-tool.sh",
+                "tooltip-format": "Custom tools"
+        },
+
+	 "custom/impacket-scripts": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"/usr/share/kali-menu/helper-scripts/impacket-scripts.sh\"",
+                "tooltip-format": "impacket-scripts"
+        },
+
+	 "custom/impacket-smbexec": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"impacket-smbexec -h\"",
+                "tooltip-format": "impacket-smbexec"
+        },
+
+	 "custom/impacket-smbserver": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"impacket-smbserver -h\"",
+                "tooltip-format": "impacket-smbserver"
+        },
+
+	 "custom/iodine-client-start": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"iodine-client-start\"",
+                "tooltip-format": "iodine-client-start"
+        },
+
+	 "custom/istat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"istat\"",
+                "tooltip-format": "istat"
+        },
+
+	 "custom/jcat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"jcat\"",
+                "tooltip-format": "jcat"
+        },
+
+	 "custom/jls": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"jls\"",
+                "tooltip-format": "jls"
+        },
+
+	 "custom/john": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"/usr/share/kali-menu/helper-scripts/john.sh\"",
+                "tooltip-format": "john"
+        },
+
+	 "custom/kismet": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"kismet -h\"",
+                "tooltip-format": "kismet"
+        },
+
+	 "custom/laudanum": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"laudanum\"",
+                "tooltip-format": "laudanum"
+        },
+
+	 "custom/lbd": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"lbd\"",
+                "tooltip-format": "lbd"
+        },
+
+	 "custom/legion": {
+                "format": " ",
+                "on-click": "exec foot -H pkexec legion",
+                "tooltip-format": "legion"
+        },
+
+	 "custom/linpeas": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"linpeas\"",
+                "tooltip-format": "linpeas"
+        },
+
+	 "custom/macchanger": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"macchanger -h\"",
+                "tooltip-format": "macchanger"
+        },
+
+	 "custom/mactime": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"mactime\"",
+                "tooltip-format": "mactime"
+        },
+
+	 "custom/magicrescue": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"magicrescue\"",
+                "tooltip-format": "magicrescue"
+        },
+
+	 "custom/masscan": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"masscan --help\"",
+                "tooltip-format": "masscan"
+        },
+
+	 "custom/medusa": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"medusa\"",
+                "tooltip-format": "medusa"
+        },
+
+	 "custom/metasploit-framework": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"/usr/share/kali-menu/helper-scripts/metasploit-framework.sh\"",
+                "tooltip-format": "metasploit-framework"
+        },
+
+	 "custom/mimikatz": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"mimikatz\"",
+                "tooltip-format": "mimikatz"
+        },
+
+	 "custom/miredo": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"miredo -h\"",
+                "tooltip-format": "miredo"
+        },
+
+	 "custom/mitmproxy": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"mitmproxy -h\"",
+                "tooltip-format": "mitmproxy"
+        },
+
+	 "custom/mmcat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"mmcat\"",
+                "tooltip-format": "mmcat"
+        },
+
+	 "custom/mmls": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"mmls\"",
+                "tooltip-format": "mmls"
+        },
+
+	 "custom/mmstat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"mmstat\"",
+                "tooltip-format": "mmstat"
+        },
+
+	 "custom/msf-nasm_shell": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"msf-nasm_shell\"",
+                "tooltip-format": "msf-nasm_shell"
+        },
+
+	 "custom/msfpc": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"msfpc\"",
+                "tooltip-format": "msfpc"
+        },
+
+	 "custom/msfvenom": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"msfvenom -h\"",
+                "tooltip-format": "msfvenom"
+        },
+
+	 "custom/mysql": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"mysql -h\"",
+                "tooltip-format": "mysql"
+        },
+
+	 "custom/nbtscan": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"nbtscan\"",
+                "tooltip-format": "nbtscan"
+        },
+
+	 "custom/ncrack": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"ncrack -h\"",
+                "tooltip-format": "ncrack"
+        },
+
+	 "custom/netcat": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"netcat -h\"",
+                "tooltip-format": "netcat"
+        },
+
+	 "custom/netdiscover": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"netdiscover -h\"",
+                "tooltip-format": "netdiscover"
+        },
+
+	 "custom/netexec": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"netexec -h\"",
+                "tooltip-format": "netexec"
+        },
+
+	 "custom/NetHunter": {
+                "format": " ",
+                "on-click": "exec foot -H x-www-browser https://www.kali.org/kali-nethunter/",
+                "tooltip-format": "NetHunter"
+        },
+
+	 "custom/netmask": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"netmask -h\"",
+                "tooltip-format": "netmask"
+        },
+
+	 "custom/netsniff-ng": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"netsniff-ng -h\"",
+                "tooltip-format": "netsniff-ng"
+        },
+
+	 "custom/nikto": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"nikto --Help\"",
+                "tooltip-format": "nikto"
+        },
+
+	 "custom/nmap": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"nmap -h\"",
+                "tooltip-format": "nmap"
+        },
+
+	 "custom/nuclei": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"nuclei -h\"",
+                "tooltip-format": "nuclei"
+        },
+
+	 "custom/onesixtyone": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"onesixtyone\"",
+                "tooltip-format": "onesixtyone"
+        },
+
+	 "custom/ophcrack-cli": {
+                "format": " ",
+                "on-click": "exec foot -H /usr/share/kali-menu/exec-in-shell \"ophcrack-cli -h\"",
+                "tooltip-format": "ophcrack-cli"
+        },
+
+}

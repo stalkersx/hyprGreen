@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=arp-scan
+Comment=Send ARP requests to target hosts and display responses
+Exec=/usr/share/kali-menu/exec-in-shell "arp-scan -h"
+Icon=kali-arp-scan
+StartupNotify=false
+Terminal=true
+Type=Application
+Categories=kali-remote-system-discovery
+X-Kali-Package=arp-scan

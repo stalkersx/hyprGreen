@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=nuclei
+Comment=Fast and customizable vulnerability scanner based on simple YAML based DSL
+Exec=/usr/share/kali-menu/exec-in-shell "nuclei -h"
+Icon=kali-nuclei
+StartupNotify=false
+Terminal=true
+Type=Application
+Categories=kali-web-vulnerability-scanning
+X-Kali-Package=nuclei

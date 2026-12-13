@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=Chromium Web Browser
+Comment=
+Exec=/usr/bin/chromium %U
+Terminal=false
+X-MultipleArgs=false
+Type=Application
+Icon=chromium
+Categories=Network;WebBrowser;
+StartupWMClass=chromium
+StartupNotify=true
+Keywords=browser
