@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Audacious
+Comment=Listen to music
+Icon=audacious
+Categories=AudioVideo;Audio;Player;GTK;
+Exec=/usr/bin/audacious
+StartupNotify=false
+Terminal=false

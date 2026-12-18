@@ -1,5 +1,7 @@
-width=600
-height=400
+width=400
+height=200
+xoffset=2
+yoffset=5
 location=center
 show=drun
 prompt=Applications
@@ -11,6 +13,6 @@ orientation=vertical
 content_halign=fill
 insensitive=true
 allow_images=true
-image_size=36
+image_size=25
 matching=fuzzy
 hide_scroll=false

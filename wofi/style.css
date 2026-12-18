@@ -3,12 +3,25 @@ window {
 	border-radius: 12px;
 }
 
+#entry {
+  padding: 2px 4px;
+}
+
+#text {
+	font-size: 10px;
+	color: white;
+}
+
 #input {
 	background-color: rgba(30,30,30, 0.8);
+	margin: 3px;
+	padding: 2px 2px;
 	border: none;
 	color: white;
+	min-height: 0;
 }
 
 #entry:selected {
 	background-color: rgba(100,100,255, 0.5);
+	outline: none;
 }

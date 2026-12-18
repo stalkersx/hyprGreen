@@ -7,8 +7,10 @@
                 },
                 "modules": [
 			"custom/app",
+			"custom/Audacious",
 			"custom/ChromiumWebBrowser",
 			"custom/VisualStudioCode",
+			"custom/FileManager",
                 ],
         },
 
@@ -18,16 +20,28 @@
                 "tooltip-format": "Applications"
         },
 
+	 "custom/Audacious": {
+                "format": " ",
+                "on-click": "exec /usr/bin/audacious",
+                "tooltip-format": "Audacious"
+        },
+
 	 "custom/ChromiumWebBrowser": {
                 "format": " ",
-                "on-click": "exec /usr/bin/chromium %U",
+                "on-click": "exec /usr/bin/chromium",
                 "tooltip-format": "ChromiumWebBrowser"
         },
 
 	 "custom/VisualStudioCode": {
                 "format": " ",
-                "on-click": "exec /usr/share/code/code %F",
+                "on-click": "exec /usr/bin/code",
                 "tooltip-format": "VisualStudioCode"
+        },
+
+	 "custom/FileManager": {
+                "format": " ",
+                "on-click": "exec exo-open --launch FileManager",
+                "tooltip-format": "FileManager"
         },
 
 }

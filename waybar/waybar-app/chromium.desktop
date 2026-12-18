@@ -2,7 +2,7 @@
 Version=1.0
 Name=Chromium Web Browser
 Comment=
-Exec=/usr/bin/chromium %U
+Exec=/usr/bin/chromium
 Terminal=false
 X-MultipleArgs=false
 Type=Application

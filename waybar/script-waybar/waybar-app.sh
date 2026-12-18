@@ -167,6 +167,7 @@ OEM
         background-position: center;
         background-repeat: no-repeat;
         background-size: contain;
+	font-size: 10px;
         min-width: 10px;
         margin-left: 8px;
         margin-right: 5px;

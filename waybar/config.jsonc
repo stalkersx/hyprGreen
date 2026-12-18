@@ -62,7 +62,7 @@
 	"custom/wofi": {
 		"format": "",
 		"tooltip-format": "Menu Applications\nClose : Click Right",
-		"on-click": "wofi --show drun",
+		"on-click": "~/.config/wofi/wofi-hide-kali.sh",
 		"on-click-right": "pkill wofi"
 	},
 	"custom/term": {

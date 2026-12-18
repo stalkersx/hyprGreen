@@ -25,11 +25,23 @@ window#waybar {
 }
 
 /*tool style*/
+#custom-Audacious {
+        background-image: url("/usr/share/icons/hicolor/48x48/apps/audacious.png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+	font-size: 10px;
+        min-width: 10px;
+        margin-left: 8px;
+        margin-right: 5px;
+}
+
 #custom-ChromiumWebBrowser {
         background-image: url("/usr/share/icons/hicolor/256x256/apps/chromium.png");
         background-position: center;
         background-repeat: no-repeat;
         background-size: contain;
+	font-size: 10px;
         min-width: 10px;
         margin-left: 8px;
         margin-right: 5px;
@@ -40,6 +52,18 @@ window#waybar {
         background-position: center;
         background-repeat: no-repeat;
         background-size: contain;
+	font-size: 10px;
+        min-width: 10px;
+        margin-left: 8px;
+        margin-right: 5px;
+}
+
+#custom-FileManager {
+        background-image: url("/usr/share/icons/Flat-Remix-Red-Dark/apps/scalable/org.xfce.filemanager.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+	font-size: 10px;
         min-width: 10px;
         margin-left: 8px;
         margin-right: 5px;
